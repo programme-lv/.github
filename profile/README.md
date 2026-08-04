@@ -1,5 +1,7 @@
-Programme.lv ir jauna programmēšanas apguves platforma ar mērķi darīt Latviju par programmēšanas lielvalsti.
+Programme.lv ir vieta, kur sākt programmēt.
 
-Platforma palīdzēs skolēniem un studentiem apgūt programmēšanu, nodrošinot tās lietotājus ar bāgātību teorijas klāstu, kā arī risināmiem uzdevumiem dažādos līmeņus. Programme.lv arī nodrošina iespēju pasniedzējiem veidot savus uzdevumus, sekot līdzi grupas aktivitātei un piemeklēt tēmai atbilstošus programmēšanas uzdevumus.
+Platforma piedāvā viegli saprotamus un izglītojošus programmēšanas uzdevumus latviešu valodā, kas īpaši piemēroti vidusskolēniem un iesācējiem. Līdzās pamata uzdevumiem pieejami arī sarežģītāki izaicinājumi, tostarp Latvijas informātikas olimpiādes arhīvs.
 
-Mūsu platforma atšķirās no citām platformām ar iespēju iegūt daļēju punktu skaitu par uzdevuma risinājumu.
+Risinājumus iespējams rakstīt un iesniegt tiešsaistē, saņemot automātisku vērtējumu un daļējus punktus par nepilnīgiem risinājumiem.
+
+Pasniedzēji var veidot savus uzdevumus un sekot līdzi skolēnu progresam.

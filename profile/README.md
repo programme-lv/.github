@@ -1,4 +1,4 @@
-### Neaizmirsīsim, kā domāt
+### Neaizmirstam, kā domāt
 
 Programme.lv ir programmēšanas uzdevumu arhīvs. Tajā ir vairāk nekā 160 uzdevumu: gan no Latvijas informātikas olimpiādes, gan īsi uzdevumi iesācējiem. Uzraksti programmu, kas atrod atbildi, un uzreiz redzēsi, vai tā ir pareiza.
 

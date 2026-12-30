@@ -1,7 +1,7 @@
-### Neaizmirstam, kā domāt
+### Think anyway.
 
-Programme.lv ir programmēšanas uzdevumu arhīvs. Tajā ir vairāk nekā 160 uzdevumu: gan no Latvijas informātikas olimpiādes, gan īsi uzdevumi iesācējiem. Uzraksti programmu, kas atrod atbildi, un uzreiz redzēsi, vai tā ir pareiza.
+[Programme.lv](https://programme.lv) is an archive of programming problems, from short exercises for beginners to the finals of the Latvian Olympiad in Informatics.
 
-[Cik zobratu šajā mehānismā var griezties?](https://programme.lv/tasks/lio2021zobrati) [Kādu ceļu veic gaismas stars kastē ar spoguļu sienām?](https://programme.lv/tasks/lio2024spokaste) [Vai mana stacija ir pa ceļam šim vilcienam?](https://programme.lv/tasks/lio2026pacelam) Risinot šādus uzdevumus, var saprast, kā darbojas pasaule un tehnoloģijas, un iemācīties matemātiku.
+An AI assistant will write you a solution if you ask. But a computer beat the world chess champion in 1997, and people play chess anyway. There are mushrooms at the market, and people go to the forest anyway.
 
-Skolotāji var uzdot uzdevumus savai klasei un redzēt skolēnu rezultātus.
+And if you lean on AI for every answer, it gets harder to manage without it. So here's [a problem from the 2002 Olympiad](https://programme.lv/tasks/tornisdivi). Seventy-two finalists were given it, and nobody solved it.
